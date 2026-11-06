@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmet E. Özdağ — Cyber-Resilient Autonomous Vehicle Technology</title>
+  <desc id="desc">Dark technical banner with the name Ahmet E. Özdağ and the title Cyber-Resilient Autonomous Vehicle Technology. The illustration shows a blueprint-style side profile of an unmanned ground vehicle with large off-road wheels, a roof-mounted LiDAR mast, cameras, and an encrypted command link protected by a security shield.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D18"/>
+      <stop offset="55%" stop-color="#0B1526"/>
+      <stop offset="100%" stop-color="#0E1E33"/>
+    </linearGradient>
+
+    <linearGradient id="edge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="55%" stop-color="#39D0D8"/>
+      <stop offset="100%" stop-color="#39D0D8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#39D0D8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="car" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3555"/>
+      <stop offset="100%" stop-color="#101E33"/>
+    </linearGradient>
+
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10263F"/>
+      <stop offset="100%" stop-color="#0A1728"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#39D0D8" stop-opacity=".16"/>
+      <stop offset="60%" stop-color="#58A6FF" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 H 0 V 40" fill="none" stroke="#7DA2CC" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="ground" x1="620" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E4663" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#2E4663" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2E4663" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="975" cy="160" r="210" fill="url(#glow)"/>
+
+  <!-- Accent rail -->
+  <rect x="48" y="52" width="3" height="216" rx="1.5" fill="url(#edge)"/>
+
+  <!-- Corner brackets -->
+  <path d="M 38 66 V 38 H 66" fill="none" stroke="#3D5A82" stroke-opacity=".55" stroke-width="1.2"/>
+  <path d="M 1162 66 V 38 H 1134" fill="none" stroke="#3D5A82" stroke-opacity=".55" stroke-width="1.2"/>
+
+  <!-- Copy -->
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace">
+    <text x="78" y="84" fill="#58A6FF" font-size="13" letter-spacing="4.2">COMPUTER ENGINEERING STUDENT</text>
+  </g>
+
+  <text x="76" y="148" fill="#E6EDF3" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Ahmet E. Özdağ</text>
+
+  <text x="78" y="188" fill="#9FB2C9" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Cyber-Resilient Autonomous Vehicle Technology</text>
+
+  <rect x="78" y="210" width="360" height="1.5" fill="url(#rule)"/>
+
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#8CA3BF">
+    <text x="78" y="248">PERCEPTION</text>
+    <circle cx="184" cy="244" r="2" fill="#39D0D8"/>
+    <text x="198" y="248">ROS2</text>
+    <circle cx="250" cy="244" r="2" fill="#39D0D8"/>
+    <text x="264" y="248">LIDAR</text>
+    <circle cx="328" cy="244" r="2" fill="#39D0D8"/>
+    <text x="342" y="248">CYBERSECURITY</text>
+  </g>
+
+  <!-- LiDAR field -->
+  <g fill="none" stroke="#58A6FF" stroke-width="1">
+    <circle cx="920" cy="102" r="98" stroke-opacity=".08"/>
+    <circle cx="920" cy="102" r="74" stroke-opacity=".12" stroke-dasharray="2 9"/>
+    <circle cx="920" cy="102" r="50" stroke-opacity=".16"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="1.8">
+    <path d="M 822 102 A 98 98 0 0 1 920 4" stroke="#39D0D8" stroke-opacity=".38"/>
+    <path d="M 846 102 A 74 74 0 0 1 920 28" stroke="#58A6FF" stroke-opacity=".5"/>
+  </g>
+
+  <!-- Point cloud -->
+  <g fill="#58A6FF" opacity=".3">
+    <circle cx="854" cy="46" r="1.4"/>
+    <circle cx="890" cy="26" r="1.2"/>
+    <circle cx="946" cy="22" r="1.6"/>
+    <circle cx="996" cy="44" r="1.2"/>
+    <circle cx="1026" cy="78" r="1.4"/>
+    <circle cx="1038" cy="120" r="1.2"/>
+    <circle cx="1028" cy="164" r="1.5"/>
+    <circle cx="1000" cy="194" r="1.2"/>
+    <circle cx="856" cy="198" r="1.4"/>
+    <circle cx="826" cy="162" r="1.2"/>
+    <circle cx="820" cy="116" r="1.5"/>
+    <circle cx="852" cy="76" r="1.2"/>
+    <circle cx="906" cy="54" r="1.4"/>
+    <circle cx="966" cy="50" r="1.2"/>
+  </g>
+
+  <!-- Ground -->
+  <path d="M 620 268 H 1180" stroke="url(#ground)" stroke-width="1.2"/>
+  <ellipse cx="908" cy="272" rx="148" ry="7" fill="#02060C" opacity=".55"/>
+
+  <!-- Blueprint dimensions -->
+  <g fill="none" stroke="#3D5A82" stroke-opacity=".6" stroke-width="1" stroke-linecap="round">
+    <path d="M 744 150 V 268"/>
+    <path d="M 744 150 H 766"/>
+    <path d="M 744 268 H 766"/>
+    <path d="M 744 150 L 740 157 M 744 150 L 748 157"/>
+    <path d="M 744 268 L 740 261 M 744 268 L 748 261"/>
+    <path d="M 766 268 V 296 H 1050 V 268"/>
+    <path d="M 766 296 L 773 292 M 766 296 L 773 300"/>
+    <path d="M 1050 296 L 1043 292 M 1050 296 L 1043 300"/>
+  </g>
+  <text x="734" y="209" transform="rotate(-90 734 209)" text-anchor="middle" fill="#6F89A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" letter-spacing="1">1380 mm</text>
+  <text x="908" y="290" text-anchor="middle" fill="#6F89A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" letter-spacing="1">2800 mm</text>
+
+  <!-- Off-road wheels -->
+  <g>
+    <circle cx="814" cy="234" r="34" fill="#08111E" stroke="#A9C6E6" stroke-width="1.6"/>
+    <circle cx="814" cy="234" r="30.5" fill="none" stroke="#9FC4EA" stroke-width="5" stroke-dasharray="3.2 4.2" stroke-opacity=".8"/>
+    <circle cx="814" cy="234" r="18" fill="#0D1C2E" stroke="#7FA8D4" stroke-width="1.4"/>
+    <path d="M 814 217 V 251 M 799 225.5 L 829 242.5 M 799 242.5 L 829 225.5" stroke="#7FA8D4" stroke-width="1.1" opacity=".8"/>
+    <circle cx="814" cy="234" r="4" fill="#39D0D8"/>
+
+    <circle cx="1002" cy="234" r="34" fill="#08111E" stroke="#A9C6E6" stroke-width="1.6"/>
+    <circle cx="1002" cy="234" r="30.5" fill="none" stroke="#9FC4EA" stroke-width="5" stroke-dasharray="3.2 4.2" stroke-opacity=".8"/>
+    <circle cx="1002" cy="234" r="18" fill="#0D1C2E" stroke="#7FA8D4" stroke-width="1.4"/>
+    <path d="M 1002 217 V 251 M 987 225.5 L 1017 242.5 M 987 242.5 L 1017 225.5" stroke="#7FA8D4" stroke-width="1.1" opacity=".8"/>
+    <circle cx="1002" cy="234" r="4" fill="#39D0D8"/>
+  </g>
+
+  <!-- Unmanned ground vehicle, side profile -->
+  <path d="M 766 224 L 766 208 Q 768 194 782 190 L 834 184 L 872 182 L 888 150 L 956 150 L 988 180 L 1024 186 L 1048 202 L 1050 218 L 1044 226 L 1036 226 A 35 35 0 0 0 968 226 L 848 226 A 35 35 0 0 0 780 226 Z" fill="url(#car)" stroke="#C7DCF2" stroke-width="1.6" opacity=".97"/>
+
+  <!-- Suspension -->
+  <g fill="none" stroke="#7FA8D4" stroke-opacity=".65" stroke-width="1.2">
+    <path d="M 846 214 L 814 234 M 846 222 L 814 234"/>
+    <path d="M 970 214 L 1002 234 M 970 222 L 1002 234"/>
+    <path d="M 854 198 L 826 228" stroke-opacity=".4"/>
+    <path d="M 962 198 L 990 228" stroke-opacity=".4"/>
+  </g>
+
+  <!-- Body details -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 840 190 H 998" stroke="#5B85B2" stroke-opacity=".55" stroke-width="1"/>
+    <path d="M 850 218 H 966" stroke="#5B85B2" stroke-opacity=".4" stroke-width="1"/>
+    <path d="M 872 198 L 940 198 L 958 212 L 872 212 Z" stroke="#4E719A" stroke-opacity=".55" stroke-width="1"/>
+    <path d="M 884 200 L 930 210 M 884 210 L 930 200" stroke="#4E719A" stroke-opacity=".35" stroke-width="1"/>
+    <path d="M 1006 186 L 1040 196" stroke="#39D0D8" stroke-opacity=".9" stroke-width="2.2"/>
+    <path d="M 771 207 V 217" stroke="#E3A857" stroke-width="2.4"/>
+    <path d="M 800 194 H 818 M 800 199 H 818 M 800 204 H 818" stroke="#7FA8D4" stroke-opacity=".45" stroke-width="1"/>
+  </g>
+
+  <!-- Canopy -->
+  <path d="M 894 154 L 950 154 L 972 176 L 906 176 Z" fill="#081422" stroke="#7FB7E8" stroke-opacity=".9" stroke-width="1.2"/>
+  <path d="M 900 158 H 946" stroke="#C7DCF2" stroke-opacity=".2" stroke-width="1"/>
+  <circle cx="900" cy="150" r="1.4" fill="#39D0D8"/>
+  <circle cx="944" cy="150" r="1.4" fill="#39D0D8"/>
+
+  <!-- Sensor suite -->
+  <rect x="800" y="180" width="18" height="9" rx="2" fill="#10253D" stroke="#C7DCF2" stroke-width="1"/>
+  <circle cx="812" cy="184.5" r="2.2" fill="#0A1728" stroke="#39D0D8" stroke-width="1"/>
+  <rect x="1028" y="180" width="14" height="9" rx="2" fill="#10253D" stroke="#C7DCF2" stroke-width="1"/>
+  <circle cx="1041" cy="184.5" r="2" fill="#0A1728" stroke="#39D0D8" stroke-width="1"/>
+  <path d="M 790 190 V 158" stroke="#A9C6E6" stroke-width="1.6"/>
+  <circle cx="790" cy="158" r="2.6" fill="#39D0D8"/>
+
+  <!-- LiDAR mast -->
+  <rect x="906" y="144" width="28" height="7" rx="2" fill="#12263E" stroke="#C7DCF2" stroke-width="1"/>
+  <rect x="917" y="110" width="6" height="36" fill="#1B3553" stroke="#C7DCF2" stroke-width="1"/>
+  <rect x="913" y="112" width="14" height="5" fill="#24425F" stroke="#7FA8D4" stroke-width=".8"/>
+  <rect x="904" y="92" width="32" height="20" rx="6" fill="#0E2036" stroke="#C7DCF2" stroke-width="1.4"/>
+  <ellipse cx="920" cy="93" rx="14" ry="4" fill="#1B3A5C" stroke="#39D0D8" stroke-width="1"/>
+  <rect x="904" y="101" width="32" height="3" fill="#39D0D8" opacity=".3"/>
+
+  <text x="892" y="220" fill="#7FB7E8" font-family="'JetBrains Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" letter-spacing="2.2" opacity=".9">UGV-01</text>
+
+  <!-- Secure command link -->
+  <path d="M 790 158 Q 955 30 1068 76" fill="none" stroke="#39D0D8" stroke-opacity=".4" stroke-width="1.2" stroke-dasharray="3 6"/>
+  <circle cx="956" cy="70" r="1.8" fill="#39D0D8" opacity=".75"/>
+  <circle cx="1008" cy="64" r="1.8" fill="#39D0D8" opacity=".6"/>
+
+  <!-- Security shield -->
+  <g transform="translate(1088 64)">
+    <path d="M 0 -26 L 22 -17 V 4 C 22 18 11 27 0 32 C -11 27 -22 18 -22 4 V -17 Z" fill="url(#shield)" stroke="#39D0D8" stroke-opacity=".8" stroke-width="1.4"/>
+    <rect x="-8" y="0" width="16" height="12" rx="2.5" fill="none" stroke="#39D0D8" stroke-width="1.8"/>
+    <path d="M -4.5 0 V -4 A 4.5 4.5 0 0 1 4.5 -4 V 0" fill="none" stroke="#39D0D8" stroke-width="1.8"/>
+    <circle cx="0" cy="6" r="1.4" fill="#39D0D8"/>
+  </g>
+  <text x="1088" y="112" text-anchor="middle" fill="#6F89A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.6">SECURE LINK</text>
+</svg>
